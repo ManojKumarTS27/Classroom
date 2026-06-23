@@ -1,0 +1,135 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body{
+min-height: 100vh;
+background: linear-gradient(135deg, #667eea, #764ba2);
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.chat-container{
+width: 550px;
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(15px);
+border: 1px solid rgba(255,255,255,0.2);
+border-radius: 20px;
+padding: 25px;
+box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+}
+
+.chat-title{
+text-align: center;
+color: white;
+font-size: 30px;
+font-weight: 700;
+margin-bottom: 20px;
+letter-spacing: 1px;
+}
+
+.chat-feed{
+height: 350px;
+overflow-y: auto;
+background: rgba(255,255,255,0.1);
+border-radius: 15px;
+padding: 15px;
+margin-bottom: 20px;
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.chat-feed::-webkit-scrollbar{
+width: 6px;
+}
+
+.chat-feed::-webkit-scrollbar-thumb{
+background: rgba(255,255,255,0.4);
+border-radius: 10px;
+}
+
+.message{
+max-width: 75%;
+padding: 12px 16px;
+border-radius: 18px;
+word-wrap: break-word;
+animation: slideIn 0.3s ease-in-out;
+}
+
+.trainer-message{
+align-self: flex-start;
+background: rgba(255,255,255,0.9);
+color: #333;
+border-bottom-left-radius: 5px;
+}
+
+.your-message{
+align-self: flex-end;
+background: linear-gradient(135deg,#00c6ff,#0072ff);
+color: white;
+border-bottom-right-radius: 5px;
+}
+
+.sender{
+display: block;
+font-size: 12px;
+font-weight: 600;
+margin-bottom: 4px;
+opacity: 0.8;
+}
+
+.input-section{
+display: flex;
+gap: 10px;
+}
+
+.chat-input{
+flex: 1;
+padding: 14px;
+border: none;
+border-radius: 12px;
+outline: none;
+font-size: 15px;
+background: rgba(255,255,255,0.9);
+}
+
+.chat-input:focus{
+box-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+.send-button{
+padding: 14px 24px;
+border: none;
+border-radius: 12px;
+background: linear-gradient(135deg,#ff9966,#ff5e62);
+color: white;
+font-size: 15px;
+font-weight: 600;
+cursor: pointer;
+transition: all 0.3s ease;
+}
+
+.send-button:hover{
+transform: translateY(-2px);
+box-shadow: 0 5px 15px rgba(255,94,98,0.4);
+}
+
+.send-button:active{
+transform: scale(0.95);
+}
+
+@keyframes slideIn{
+from{
+opacity: 0;
+transform: translateY(10px);
+}
+to{
+opacity: 1;
+transform: translateY(0);
+}
+}
